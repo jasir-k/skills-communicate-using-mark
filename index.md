@@ -12,3 +12,8 @@
 $ git init
 Initialized empty git repositary in /users/skills/projects/recipe-repositary/.git/
 ```
+
+- [x] List syntax is required
+- [ ] This item is complete
+- [x] This item is not complete
+
